@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://balotech1.github.io/Btech/sitemap.xml
