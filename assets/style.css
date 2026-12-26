@@ -239,3 +239,5 @@ img[src$="team-aliyu-o.webp"],img[src$="team-ibrahim-b.webp"]{object-position:ce
 .menu a.active:after{display:none}
 
 .footer{padding:34px 0 22px}.footer-grid{grid-template-columns:1.4fr .7fr;gap:36px}.footer h3{margin:0 0 10px}.footer a{margin:6px 0}.legal{margin-top:22px;padding-top:16px}
+
+.footer-grid{grid-template-columns:1.5fr .7fr .9fr .7fr;gap:32px}@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
